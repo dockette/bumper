@@ -1,5 +1,5 @@
 DOCKER_PLATFORM=linux/amd64
-WINDMILL_VERSION=1.887.0
+WINDMILL_VERSION=1.917.0
 
 .PHONY: repack-windmill
 repack-windmill:
